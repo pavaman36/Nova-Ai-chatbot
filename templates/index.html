@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Nova — your AI space</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="{{ url_for('static', filename='js/main.js') }}" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="/" aria-label="Nova home"><span class="brand-mark">✦</span><span>nova</span></a>
+      <button class="new-chat" id="new-chat"><span>＋</span> New chat <kbd>⌘ K</kbd></button>
+      <div class="side-label">YOUR SPACE</div>
+      <button class="side-link active" id="home-link"><span>◈</span> Explore</button>
+      <div class="side-label recent-label">RECENT</div>
+      <div class="chat-history" id="chat-history"><p class="empty-history">Your conversations will show up here.</p></div>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card"><span class="upgrade-icon">✧</span><div><strong>A little more magic</strong><small>Make Nova part of your day.</small></div><span class="upgrade-arrow">↗</span></div>
+        <button class="profile" id="profile-button"><span class="avatar" id="avatar">N</span><span class="profile-copy"><strong id="profile-name">Guest</strong><small id="profile-status">Sign in to save chats</small></span><span class="profile-menu">···</span></button>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar"><button class="icon-button mobile-menu" id="menu-toggle" aria-label="Open menu">☰</button><span class="topbar-note"><span class="status-dot"></span> Your thoughtful AI companion</span><button class="topbar-account" id="account-button">Sign in <span>↗</span></button></header>
+      <section class="workspace" id="workspace">
+        <div class="welcome" id="welcome">
+          <div class="sparkle-orbit"><span>✦</span><i></i><b></b></div>
+          <p class="eyebrow">A FRESH PERSPECTIVE, ANYTIME</p>
+          <h1>Good ideas start<br>with <span>a little wonder.</span></h1>
+          <p class="welcome-copy">Ask what’s on your mind. Nova is here to help you think, create, and figure things out.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Help me plan a calm, productive week"><span class="suggestion-icon lilac">⌁</span><span><strong>Plan my week</strong><small>Make room for what matters</small></span><b>↗</b></button>
+            <button class="suggestion" data-prompt="Give me three creative ideas for a personal project"><span class="suggestion-icon peach">✳</span><span><strong>Find inspiration</strong><small>Get unstuck and get going</small></span><b>↗</b></button>
+            <button class="suggestion" data-prompt="Explain a difficult idea in a simple way"><span class="suggestion-icon mint">⌘</span><span><strong>Learn something</strong><small>Make the complex feel clear</small></span><b>↗</b></button>
+            <button class="suggestion" data-prompt="Help me write a warm message to someone I appreciate"><span class="suggestion-icon blue">♡</span><span><strong>Find the words</strong><small>Say it just the way you mean</small></span><b>↗</b></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </section>
+      <footer class="composer-wrap"><form class="composer" id="chat-form"><textarea id="message-input" rows="1" placeholder="Ask Nova anything..." aria-label="Message Nova"></textarea><div class="composer-tools"><span class="composer-hint"><span>✦</span> A space to think out loud</span><button class="send-button" id="send-button" type="submit" aria-label="Send message">↑</button></div></form><p class="disclaimer">Nova can make mistakes. Trust your judgment for important decisions.</p></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>

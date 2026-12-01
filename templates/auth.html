@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>Welcome to Nova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/auth.css') }}">
+  <script src="{{ url_for('static', filename='js/auth.js') }}" defer></script>
+</head>
+<body>
+  <main class="auth-layout">
+    <section class="auth-visual"><a class="brand" href="/"><span class="brand-mark">✦</span><span>nova</span></a><div class="visual-center"><div class="visual-orbit"><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="orbit-core">✦</div><span class="orbit-dot dot-one"></span><span class="orbit-dot dot-two"></span><span class="orbit-dot dot-three"></span></div><p class="visual-kicker">YOUR SPACE TO WONDER</p><h1>Curiosity looks<br>good on you.</h1><p>Bring your thoughts, big and small.<br>Let’s see where they take us.</p></div><div class="visual-footer"><span>✧</span> A little more room to think.</div></section>
+    <section class="auth-content"><a class="mobile-brand brand" href="/"><span class="brand-mark">✦</span><span>nova</span></a><div class="auth-card"><p class="eyebrow" id="form-eyebrow">YOUR NEXT CHAPTER</p><h2 id="form-title">Welcome back</h2><p class="form-subtitle" id="form-subtitle">Sign in and pick up where your mind left off.</p>
+      <div class="auth-tabs" role="tablist"><button class="auth-tab active" type="button" data-mode="login">Sign in</button><button class="auth-tab" type="button" data-mode="register">Create account</button></div>
+      <div class="form-alert" id="form-alert" role="alert"></div>
+      <form id="auth-form" novalidate>
+        <label class="field" id="name-field" hidden><span>Your name</span><div class="input-wrap"><span class="input-icon">◌</span><input id="name" name="name" autocomplete="name" placeholder="What should we call you?"></div></label>
+        <label class="field"><span>Email address</span><div class="input-wrap"><span class="input-icon">✉</span><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div></label>
+        <label class="field"><span>Password</span><div class="input-wrap"><span class="input-icon">⌑</span><input id="password" name="password" type="password" autocomplete="current-password" placeholder="At least 8 characters" required><button class="show-password" type="button" id="toggle-password" aria-label="Show password">Show</button></div></label>
+        <button class="submit-button" id="submit-button" type="submit">Sign in <span>→</span></button>
+      </form>
+      <p class="switch-copy"><span id="switch-prompt">New to Nova?</span> <button type="button" id="switch-mode">Create an account</button></p>
+      <a class="back-link" href="/">← Back to Nova</a>
+    </div><p class="legal-note">By continuing, you agree to use Nova thoughtfully.</p></section>
+  </main>
+</body>
+</html>
